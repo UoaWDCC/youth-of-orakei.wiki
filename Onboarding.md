@@ -36,19 +36,19 @@ Houston watches you code and you get some cool colours too!
 
 # Ticket Lifecycle
 
-The PM and TL will be in charge of creating most of the tickets as time passes, but once we get the base requirements up and going, we are open to hearing any ideas for future tickets. :)
+_The PM and TL will be in charge of creating most of the tickets as time passes, but once we get the base requirements up and going, we are open to hearing any ideas for future tickets. :)_
 
 ## How to work on a ticket
 
-If any of these terms are new to you, please refer to the FAQ at the bottom of this page.
+If any of these terms are new to you, please refer to the FAQ at the bottom of this page. 
 
 ### Step 1. 
-On Jira, a ticket will be assigned to you in the To Do column. This task represents a task for you to complete in the next sprint cycle. For this example, we have the ticket 'Add Houston to the README'.   
+On Jira, a ticket<sup>5</sup> will be assigned to you in the To-Do column, in Jira<sup>6</sup>. This task represents a task for you to complete in the next sprint cycle. For this example, we have the ticket 'Add Houston to the README'.   
 
 ![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/67ef84ba-af82-4f9b-8374-9251ca6d6a48)
 
 ### Step 2.
-To work on the ticket, you can create a branch in GitHub that is linked to it.   
+To work on the ticket, you can create a branch<sup>7</sup> in GitHub that is linked to it.   
 Important: **You must include the issue key in the name of the branch\* to link it to the Jira ticket**.  
   
 In this case, it would be `ORAKEI-3`. One common way to do this is using `git checkout` on the Command Line, for example, `git checkout -b ORAKEI-3-<branch-name>` where `<branch name>` is whatever you want to call the branch.
@@ -72,7 +72,7 @@ If you did this step correctly, you should see a branch icon that you can hover 
 ![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/51ff852e-bf8b-4d95-bdf8-6bbf83354789)
 
 ### Step 4.
-Once you've finished your ticket, you can create a pull request (or PR) on GitHub. First, navigate to the Pull request tab on GitHub and click 'New Pull Request.'
+Once you've finished your ticket, you can create a pull request<sup>8</sup> (or PR) on GitHub. First, navigate to the Pull request tab on GitHub and click 'New Pull Request.'
 
 ![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/f8188a01-6aa4-4eb9-b76a-3ab6db3c3074)
 
@@ -100,26 +100,31 @@ Congrats!! You have successfully made changes to the repository! Houston is plea
 
 # FAQs
 
-What is Git?
+1. What is Git?
 > This is a version control system, used for tracking changes within a file system. It works through a repository (or "repo") containing all the project files and the revision history.
 
-What is Homebrew?
+2. What is Homebrew?
 > Homebrew is a package manager for MacOS and Linux to help install software directly from the command line.
 
-What is Astro?
+3. What is Astro?
 > It is a static site generator, or in other words, a framework that loads pre-built HTML and CSS. It is relatively new framework, designed for making content-heavy sites that run quickly and smoothly.
 
-What is NodeJS?
+4. What is NodeJS?
 > It is a JavaScript framework that allows JavaScript to be run on the web application's server side. It can handle requests from the browser and formulate some responses, such as an HTML page or CSS files. It is often used in a full-stack workflow with frameworks such as React, Vue, or, in our case, Astro.
 
-What is a ticket?
+5. What is a ticket?
 > This is a task assigned to someone to compartmentalize development. It helps us prioritize tasks based on urgency or tags and gives us a clear picture of what parts of the program require work, are in progress, or are finished.
 
-What is Jira?
+6. What is Jira?
 > It's a system for tickets developed by Atlassian. Many Agile teams use Jira to manage workflow for task management.
 
-What is a pull request?
+7. What is a branch?
+> It is a contained area of the repository where you can implement and test new features without directly modifying someone else's files.
+
+8. What is a pull request?
 > It is a proposal to merge one branch into another. Other developers can review the changes and make comments before taking those changes and merging them with another branch. We would want to pull request one branch into the main branch for most changes.  
 
+9. Can I use GitHub Desktop to do most of this?
+> Yes, you are free to commit, pull and push in whatever way you see fit. This command line stuff is just good to know for any general project :)
 
 
