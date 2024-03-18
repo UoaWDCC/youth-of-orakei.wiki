@@ -3,7 +3,7 @@
 
 # Software to install
 
-### **Git** - Version Control
+### REQUIRED: **Git** - Version Control
 [Download Git](https://git-scm.com/downloads)
 
 Note for MacOS users: You may want to install Homebrew first before you install Git
@@ -18,10 +18,10 @@ Steps for installing Homebrew by Yash:
 5. Once installed, read Terminal, it should prompt you to type something along the lines of `brew help`
 6. Let that run its course, after this, you are now able to install git by entering `brew install git`
 
-### **Astro** - Front-end Framework
+### REQUIRED: **Astro** - Front-end Framework
 Astro will be installed in the repository, once you run `npm install`. To parse the syntax, an extension called 'Astro' can be installed through 'Extensions' on Visual Studio Code to view the syntax.
 
-### **Node** - Back-end Framework for server-side JavaScript
+### REQUIRED: **Node** - Back-end Framework for server-side JavaScript
 [Download Node](https://nodejs.org/en/download)
 
 ### HIGHLY RECOMMENDED: **GitHub Desktop** - Allows you to make changes using Git without needing a Command Terminal
