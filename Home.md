@@ -1,6 +1,6 @@
 # Welcome to the Youth of Ōrākei Website wiki!
 
-This project is about the Youth of Ōrākei Website Portal, which showcases the Youth of Ōrākei and promotes their people, events, and values to the local community!
+This project is about the Youth of Ōrākei Website Portal, which showcases the Youth of Ōrākei and promotes their people, events, and values to the local community! Please visit the [[Quickstart]] to learn how to launch the program.
 
 ## Client
 
