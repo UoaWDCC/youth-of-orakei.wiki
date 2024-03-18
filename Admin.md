@@ -27,8 +27,8 @@ In this case, it would be `ORAKEI-3`. One common way to do this is using `git ch
 _*Note that the branch name cannot have spaces, instead use dashes ('-') to separate words._
 
 ### Step 3.
-You will now be looking at this branch. Once you make your changes on your branch, you can make commits and **add the issue key to the name of your commit**. This will allow any commits to be seen within the associated Jira ticket. You can use GitHub Desktop, Visual Studio Code, or the Command Line to make your commits. For our example, I will use Visual Studio Code's built-in committing system.  
-**Remember always to PLESAE COMMIT YOUR CHANGES OFTEN to your branch!** _(We don't wanna lose our progress here. This will also show the project execs that we're being productive ;) )_  
+You will now be looking at this branch. Once you make your changes on your branch, you can make commits and **add the issue key to the name of your commit**. This will allow any commits to be seen within the associated Jira ticket. You can use GitHub Desktop, Visual Studio Code, or the Command Line to make your commits. I will use Visual Studio Code's built-in committing system for our example.  
+**Remember always to PLEASE COMMIT YOUR CHANGES OFTEN to your branch!** _(We don't wanna lose our progress here. This will also show the project execs that we're being productive ;) )_  
 ![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/10eee0f2-24ce-4383-ab86-d08313d759e0)  
 ![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/397c2d56-5cf1-4b8c-aee7-859e5aae6637)
 
