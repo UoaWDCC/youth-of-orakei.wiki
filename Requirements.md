@@ -3,7 +3,7 @@
 The Youth of Ōrākei wants the following pages in the site, similar to the [Howick Youth Council](https://www.howickyouthcouncil.org.nz/).
 > - **MVP:** A list of members + teams with pitctures. 
 > - **MVP:** Showing upcoming projects, similar Linktree. 
-> - **Stretch** Archive of old projects. 
+> - **Stretch:** Archive of old projects. 
 > - **MVP:** Summary of the work of current and past teams. 
 > - **MLP:** 'Contact us' page
 > - **Stretch** The recruiting members option is in the navbar. 
