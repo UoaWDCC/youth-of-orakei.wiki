@@ -1,8 +1,34 @@
 # Year Plan for WDCC Projects
 ![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/4e961dba-3e19-4edb-a72e-926de769379a)
 
-# Sprint Structure
-To be decided
+# Software to install
+
+### **Git** - Version Control
+[Download Git](https://git-scm.com/downloads)
+
+Note for MacOS users: You may want to install Homebrew first before you install Git
+[Download Homebrew](https://brew.sh/)  
+![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/2015971d-01f6-4a25-8c9d-eba375b2e42b)  
+
+Steps for installing Homebrew by Yash:
+1. First open Terminal on your laptop
+2. Copy this into your terminal space: `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
+3. It should ask you to enter your laptop login password
+4. It will now install homebrew
+5. Once installed, read Terminal, it should prompt you to type something along the lines of `brew help`
+6. Let that run its course, after this, you are now able to install git by entering `brew install git`
+
+### **Astro** - Front-end Framework
+Astro will be installed in the repository, once you run `npm install`. To parse the syntax, an extension called 'Astro' can be installed through 'Extensions' on Visual Studio Code to view the syntax.
+
+### **Node** - Back-end Framework for server-side JavaScript
+[Download Node](https://nodejs.org/en/download)
+
+### HIGHLY RECOMMENDED: **GitHub Desktop** - Allows you to make changes using Git without needing a Command Terminal
+[Download GitHub Desktop](https://desktop.github.com/)
+
+### OPTIONAL: **Houston Theme on VS Code** 
+Houston watches you code and you get some cool colours too!
 
 # Ticket Lifecycle
 
@@ -28,6 +54,7 @@ _*Note that the branch name cannot have spaces, instead use dashes ('-') to sepa
 
 ### Step 3.
 You will now be looking at this branch. Once you make your changes on your branch, you can make commits and **add the issue key to the name of your commit**. This will allow any commits to be seen within the associated Jira ticket. You can use GitHub Desktop, Visual Studio Code, or the Command Line to make your commits. I will use Visual Studio Code's built-in committing system for our example.  
+  
 **Remember always to PLEASE COMMIT YOUR CHANGES OFTEN to your branch!** _(We don't wanna lose our progress here. This will also show the project execs that we're being productive ;) )_  
 ![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/10eee0f2-24ce-4383-ab86-d08313d759e0)  
 ![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/397c2d56-5cf1-4b8c-aee7-859e5aae6637)
@@ -52,7 +79,7 @@ This dialog box should pop up. Please select the branch you were working on.
 _Note: If you check Jira at this stage, you should now be able to see that the 'Branch' title on your ticket has now been renamed to Pull Request which is OPEN._  
 ![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/e9fb3e23-30d2-4fb5-87c7-c88a9b358497)
 
-Once your changes have been reviewed by someone, that person can then approve the pull request by merging it. For our team, we want at least one other person than the person/people who developed on the branch to approve the pull request. This allows us to check for any possible coding mistakes or errors in the branch, through peer reviewing.  
+Once someone has reviewed your changes, they can approve the pull request by merging it. For our team, we want at least one other person than the person/people who developed on the branch to approve the pull request. This allows us to check for any possible coding mistakes or errors in the branch, through peer reviewing.  
 
 ![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/0a20102c-bb57-4a31-b67f-bec07f8e50fb)
 ![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/03491dcd-b752-4ceb-990c-228d8c2f7295)
@@ -67,7 +94,6 @@ Congrats!! You have successfully made changes to the repository! Houston is plea
 
 ![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/cad61141-6ad9-4c25-b75c-eae41385b73c)
 
-
 # FAQs
 
 What is a ticket?
@@ -79,7 +105,17 @@ What is Jira?
 What is a pull request?
 > It is a proposal to merge one branch into another. Other developers can review the changes and make comments before taking those changes and merging them with another branch. We would want to pull request one branch into the main branch for most changes.  
 
+What is Git?
+> This is a version control system, used for tracking changes within a file system. It works through a repository (or "repo") containing all the project files and the revision history.
 
+What is NodeJS?
+> It is a JavaScript framework that allows JavaScript to be run on the web application's server side. It can handle requests from the browser and formulate some responses, such as an HTML page or CSS files. It is often used in a full-stack workflow with frameworks such as React, Vue, or, in our case, Astro.
+
+What is Astro?
+> It is a static site generator, or in other words, a framework that loads pre-built HTML and CSS. It is relatively new framework, designed for making content-heavy sites that run quickly and smoothly.
+
+What is Homebrew?
+> Homebrew is a package manager for MacOS to help install software directly from the command line.
 
 
 
