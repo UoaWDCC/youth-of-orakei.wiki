@@ -21,7 +21,7 @@ On Jira, a ticket will be assigned to you in the To Do column. This task represe
 To work on the ticket, you can create a branch in GitHub that is linked to it.   
 Important: **You must include the issue key in the name of the branch\* to link it to the Jira ticket**.  
   
-In this case, it would be `ORAKEI-3`. One common way to do this is using `git checkout` on the Command Line, for example, `git checkout -b ORAKEI-3-<branch-name>` where <branch name> is whatever you want to call the branch.
+In this case, it would be `ORAKEI-3`. One common way to do this is using `git checkout` on the Command Line, for example, `git checkout -b ORAKEI-3-<branch-name>` where `<branch name>` is whatever you want to call the branch.
 ![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/ada04a5c-8d84-4e13-a2ed-c8e39a452bae)
 
 _*Note that the branch name cannot have spaces, instead use dashes ('-') to separate words._
