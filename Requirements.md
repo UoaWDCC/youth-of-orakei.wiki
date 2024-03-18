@@ -1,3 +1,14 @@
+## Milestone 1
+
+For **Milestone 1**, we plan on making the following:
+> - Home Page
+> - List of members and teams with pictures
+> - A list of upcoming projects
+
+## Milestone 2
+
+TBD
+
 ## Page Requirements
 
 The Youth of Ōrākei wants the following pages in the site, similar to the [Howick Youth Council](https://www.howickyouthcouncil.org.nz/).
@@ -8,11 +19,6 @@ The Youth of Ōrākei wants the following pages in the site, similar to the [How
 > - **MLP:** 'Contact us' page
 > - **Stretch** The recruiting members option is in the navbar. 
 > - **MLP:** More number of pages, rather than long scroll-downs on fewer pages.
-
-For **Milestone 1**, we plan on making the following:
-> - Home Page
-> - List of members and teams with pictures
-> - A list of upcoming projects
 
 ## Content Requirements
 
