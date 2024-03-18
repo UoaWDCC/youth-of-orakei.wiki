@@ -1,4 +1,4 @@
-# Agile Methodology:
+# Agile Methodology
 As discussed in the interviews, we will incorporate an Agile methodology into our project execution - an industry skill. 
 
 <img src="https://www.edubridgeindia.com/blog/storage/2022/06/agile-methodology-scaled.jpg" width="600" height="400">
