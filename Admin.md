@@ -1,0 +1,85 @@
+# Year Plan for WDCC Projects
+![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/4e961dba-3e19-4edb-a72e-926de769379a)
+
+# Sprint Structure
+To be decided
+
+# Ticket Lifecycle
+
+The PM and TL will be in charge of creating most of the tickets as time passes, but once we get the base requirements up and going, we are open to hearing any ideas for future tickets. :)
+
+## How to work on a ticket
+
+If any of these terms are new to you, please refer to the FAQ at the bottom of this page.
+
+### Step 1. 
+On Jira, a ticket will be assigned to you in the To Do column. This task represents a task for you to complete in the next sprint cycle. For this example, we have the ticket 'Add Houston to the README'.   
+
+![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/67ef84ba-af82-4f9b-8374-9251ca6d6a48)
+
+### Step 2.
+To work on the ticket, you can create a branch in GitHub that is linked to it.   
+Important: **You must include the issue key in the name of the branch\* to link it to the Jira ticket**.  
+  
+In this case, it would be `ORAKEI-3`. One common way to do this is using `git checkout` on the Command Line, for example, `git checkout -b ORAKEI-3-<branch-name>` where <branch name> is whatever you want to call the branch.
+![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/ada04a5c-8d84-4e13-a2ed-c8e39a452bae)
+
+_*Note that the branch name cannot have spaces, instead use dashes ('-') to separate words._
+
+### Step 3.
+You will now be looking at this branch. Once you make your changes on your branch, you can make commits and **add the issue key to the name of your commit**. This will allow any commits to be seen within the associated Jira ticket. You can use GitHub Desktop, Visual Studio Code, or the Command Line to make your commits. For our example, I will use Visual Studio Code's built-in committing system.  
+**Remember always to PLESAE COMMIT YOUR CHANGES OFTEN to your branch!** _(We don't wanna lose our progress here. This will also show the project execs that we're being productive ;) )_  
+![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/10eee0f2-24ce-4383-ab86-d08313d759e0)  
+![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/397c2d56-5cf1-4b8c-aee7-859e5aae6637)
+
+You may move your ticket from the To Do column to the In Progress one during this stage. 
+
+Note: If you want to use the command line to publish your branch, you can use this command: `git push -u origin <branch>`.  
+![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/4b9a1fb5-f132-4d2a-85c3-7ef2b7f42dc9)
+
+If you did this step correctly, you should see a branch icon that you can hover over pop up in the corresponding Jira ticket.  
+![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/51ff852e-bf8b-4d95-bdf8-6bbf83354789)
+
+### Step 4.
+Once you've finished your ticket, you can create a pull request (or PR) on GitHub. First, navigate to the Pull request tab on GitHub and click 'New Pull Request.'
+
+![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/f8188a01-6aa4-4eb9-b76a-3ab6db3c3074)
+
+This dialog box should pop up. Please select the branch you were working on.
+
+![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/fb396b66-9370-4f11-930e-9e3da1e9914d)
+
+_Note: If you check Jira at this stage, you should now be able to see that the 'Branch' title on your ticket has now been renamed to Pull Request which is OPEN._  
+![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/e9fb3e23-30d2-4fb5-87c7-c88a9b358497)
+
+Once your changes have been reviewed by someone, that person can then approve the pull request by merging it. For our team, we want at least one other person than the person/people who developed on the branch to approve the pull request. This allows us to check for any possible coding mistakes or errors in the branch, through peer reviewing.  
+
+![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/0a20102c-bb57-4a31-b67f-bec07f8e50fb)
+![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/03491dcd-b752-4ceb-990c-228d8c2f7295)
+
+After your pull request has been reviewed and merged, you should now be able to see the changes on the ticket in Jira. If you hover over the pull request icon, it should now say MERGED.  
+![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/1418a95d-c5a0-44dc-906a-2b9d1dd82c8c)
+
+Please move this ticket to the Done column.
+
+### Step 5. Celebrate!
+Congrats!! You have successfully made changes to the repository! Houston is pleased with your work :)  
+
+![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/cad61141-6ad9-4c25-b75c-eae41385b73c)
+
+
+# FAQs
+
+What is a ticket?
+> This is a task assigned to someone to compartmentalize development. It helps us prioritize tasks based on urgency or tags and gives us a clear picture of what parts of the program require work, are in progress, or are finished.
+
+What is Jira?
+> It's a system for tickets developed by Atlassian. Many Agile teams use Jira to manage workflow for task management.
+
+What is a pull request?
+> It is a proposal to merge one branch into another. Other developers can review the changes and make comments before taking those changes and merging them with another branch. We would want to pull request one branch into the main branch for most changes.  
+
+
+
+
+
