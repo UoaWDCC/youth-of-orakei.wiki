@@ -5,10 +5,10 @@
 
 # Software to install
 
-### REQUIRED: **Git** - Version Control
+### REQUIRED: **Git<sup>1</sup>** - Version Control
 [Download Git](https://git-scm.com/downloads)
 
-Note for MacOS users: You may want to install Homebrew first before you install Git
+Note for MacOS users: You may want to install Homebrew<sup>2</sup> first before you install Git
 [Download Homebrew](https://brew.sh/)  
 ![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/2015971d-01f6-4a25-8c9d-eba375b2e42b)  
 
@@ -20,10 +20,10 @@ Steps for installing Homebrew by Yash:
 5. Once installed, read Terminal, it should prompt you to type something along the lines of `brew help`
 6. Let that run its course, after this, you are now able to install git by entering `brew install git`
 
-### REQUIRED: **Astro** - Front-end Framework
+### REQUIRED: **Astro<sup>3</sup>** - Front-end Framework
 Astro will be installed in the repository, once you run `npm install`. To parse the syntax, an extension called 'Astro' can be installed through 'Extensions' on Visual Studio Code to view the syntax.
 
-### REQUIRED: **Node** - Back-end Framework for server-side JavaScript
+### REQUIRED: **Node<sup>4</sup>** - Back-end Framework for server-side JavaScript
 [Download Node](https://nodejs.org/en/download)
 
 ### HIGHLY RECOMMENDED: **GitHub Desktop** - Allows you to make changes using Git without needing a Command Terminal
@@ -100,6 +100,18 @@ Congrats!! You have successfully made changes to the repository! Houston is plea
 
 # FAQs
 
+What is Git?
+> This is a version control system, used for tracking changes within a file system. It works through a repository (or "repo") containing all the project files and the revision history.
+
+What is Homebrew?
+> Homebrew is a package manager for MacOS and Linux to help install software directly from the command line.
+
+What is Astro?
+> It is a static site generator, or in other words, a framework that loads pre-built HTML and CSS. It is relatively new framework, designed for making content-heavy sites that run quickly and smoothly.
+
+What is NodeJS?
+> It is a JavaScript framework that allows JavaScript to be run on the web application's server side. It can handle requests from the browser and formulate some responses, such as an HTML page or CSS files. It is often used in a full-stack workflow with frameworks such as React, Vue, or, in our case, Astro.
+
 What is a ticket?
 > This is a task assigned to someone to compartmentalize development. It helps us prioritize tasks based on urgency or tags and gives us a clear picture of what parts of the program require work, are in progress, or are finished.
 
@@ -108,18 +120,6 @@ What is Jira?
 
 What is a pull request?
 > It is a proposal to merge one branch into another. Other developers can review the changes and make comments before taking those changes and merging them with another branch. We would want to pull request one branch into the main branch for most changes.  
-
-What is Git?
-> This is a version control system, used for tracking changes within a file system. It works through a repository (or "repo") containing all the project files and the revision history.
-
-What is NodeJS?
-> It is a JavaScript framework that allows JavaScript to be run on the web application's server side. It can handle requests from the browser and formulate some responses, such as an HTML page or CSS files. It is often used in a full-stack workflow with frameworks such as React, Vue, or, in our case, Astro.
-
-What is Astro?
-> It is a static site generator, or in other words, a framework that loads pre-built HTML and CSS. It is relatively new framework, designed for making content-heavy sites that run quickly and smoothly.
-
-What is Homebrew?
-> Homebrew is a package manager for MacOS to help install software directly from the command line.
 
 
 
