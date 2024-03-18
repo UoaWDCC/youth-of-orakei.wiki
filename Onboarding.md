@@ -30,6 +30,8 @@ Astro will be installed in the repository, once you run `npm install`. To parse 
 ### OPTIONAL: **Houston Theme on VS Code** 
 Houston watches you code and you get some cool colours too!
 
+![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/c787a03e-8d85-44cf-a661-0b07fd940af2)
+
 # Ticket Lifecycle
 
 The PM and TL will be in charge of creating most of the tickets as time passes, but once we get the base requirements up and going, we are open to hearing any ideas for future tickets. :)
