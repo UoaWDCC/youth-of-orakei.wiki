@@ -1,7 +1,7 @@
 # Year Plan for WDCC Projects
 ![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/4e961dba-3e19-4edb-a72e-926de769379a)
 
-[[Home]]
+[[Requirements#Milestone_1]]
 
 # Software to install
 
