@@ -17,7 +17,7 @@ The Youth of Ōrākei wants the following pages in the site, similar to the [How
 > - **MVP:** Summary of the work of current and past teams. 
 > - **MLP<sup>2</sup>:** More number of pages, rather than long scroll-downs on fewer pages.
 > - **MLP:** 'Contact us' page
-> - **Stretch<sup>3</sup>** The recruiting members option is in the navbar. 
+> - **Stretch<sup>3</sup>:** The recruiting members option is in the navbar. 
 > - **Stretch:** Archive of old projects.   
   
 ![](https://github-production-user-asset-6210df.s3.amazonaws.com/55444457/313666260-46c56a7a-f093-4d48-b439-b2e2925b3a76.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20240318%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20240318T115040Z&X-Amz-Expires=300&X-Amz-Signature=cd3c13a5c9a38b679bf1da6266dbae389afdedaedd9ddbcf6dfaebee7a1ea3eb&X-Amz-SignedHeaders=host&actor_id=55444457&key_id=0&repo_id=762048772)  
