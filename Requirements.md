@@ -20,6 +20,8 @@ The Youth of Ōrākei wants the following pages in the site, similar to the [How
 > - **Stretch** The recruiting members option is in the navbar. 
 > - **Stretch:** Archive of old projects. 
 
+> Do you not know what MVP, MLP or Stretch means? Please view the FAQ at the bottom of this page :)
+
 ## Content Requirements
 
 > - About Us Page, link to socials, pictures of members
@@ -27,4 +29,15 @@ The Youth of Ōrākei wants the following pages in the site, similar to the [How
 > - An archive of old projects, Photos, summary and description, links to videos
 > - A contacts page
 > - One separate Page for each project delivery team
-> - _Special request_: A banner or header to get people to sign up to the youth council or to their projeccts, when sign-ups are open
+> - _Special request_: A banner or header to get people to sign up for the youth council or to attend their projects when sign-ups are open
+
+# FAQs
+
+What is an MVP or Minimum Viable Product?
+> This is the website version with the essential requirements and features the client seeks. Creating this version helps us receive feedback quickly from the client.  
+
+What is an MLP or Minimum Lovable Product? (not the horse cartoon)
+> This is the version of the website that its users will love from the start. By this definition, the minimum requirement is for the client to adore the product rather than tolerate it. 
+
+What is a Stretch?
+> Stretch features would be nice, but are not essential for the client to accept the web application. We would like for you to work on Stretch tickets, which will be done when the more important MVP and MLP tickets are complete.
