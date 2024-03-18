@@ -3,10 +3,10 @@
 The Youth of Ōrākei wants the following pages in the site, similar to the [Howick Youth Council](https://www.howickyouthcouncil.org.nz/).
 > - **MVP:** A list of members + teams with pitctures. 
 > - **MVP:** Showing upcoming projects, similar Linktree. 
-> - Archive of old projects. 
+> - **Stretch** Archive of old projects. 
 > - **MVP:** Summary of the work of current and past teams. 
 > - **MLP:** 'Contact us' page
-> - The recruiting members option is in the navbar. 
+> - **Stretch** The recruiting members option is in the navbar. 
 > - **MLP:** More number of pages, rather than long scroll-downs on fewer pages.
 
 For **Milestone 1**, we plan on making the following:
@@ -17,7 +17,7 @@ For **Milestone 1**, we plan on making the following:
 ## Content Requirements
 
 > - About Us Page, link to socials, pictures of members
-> - Upcoming projects, images, a short description and sign-up page
+> - Upcoming projects, images, a short description and a sign-up page
 > - An archive of old projects, Photos, summary and description, links to videos
 > - A contacts page
 > - One separate Page for each project delivery team
