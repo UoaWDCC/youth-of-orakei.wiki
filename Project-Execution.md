@@ -18,7 +18,34 @@ Referring to the picture I've provided above, you can see that on the road to de
 
 * We are guiding that within the 2-week long sprint; we try to have a good prototype done by the end of the first week so we can test and discuss how to make it better. Then, the second week is spent perfecting and improving it. 
 
-## Commits
+## User Stories
+
+We will be using user stories to outline the specific requirements our client wants. 
+
+Each ticket will have a user story associated with it.
+
+User stories follow this structure:
+As a **<role>**
+I want to **<action>**
+so that **<goal>**
+
+For example:
+As a young person wanting to join a YOO event
+I want to view the signup form
+so that I can let the event organizers know I am attending
+
+## Acceptance Criteria
+
+Acceptance criteria define the boundaries of a user story. After we finish a ticket, we want to check if the user story is completed and working as intended. Acceptance criteria help us with this and is in the following format:
+
+Given **context**
+When **action**
+Then **intended outcome**
+
+For example:
+Given the name input is blank in the contact form
+When the user clicks on the submit button
+Then the user is prompted to input their name, before submitting
 
 ## Commits
 
