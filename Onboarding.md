@@ -63,6 +63,8 @@ You will now be looking at this branch. Once you make your changes on your branc
 ![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/10eee0f2-24ce-4383-ab86-d08313d759e0)  
 ![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/397c2d56-5cf1-4b8c-aee7-859e5aae6637)
 
+You can commit using the Command Line with the command `git commit -m "commit message"`.
+
 You may move your ticket from the To Do column to the In Progress one during this stage. 
 
 Note: If you want to use the command line to publish your branch, you can use this command: `git push -u origin <branch>`.  
