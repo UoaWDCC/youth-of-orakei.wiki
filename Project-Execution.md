@@ -18,6 +18,18 @@ Referring to the picture I've provided above, you can see that on the road to de
 
 * We are guiding that within the 2-week long sprint; we try to have a good prototype done by the end of the first week so we can test and discuss how to make it better. Then, the second week is spent perfecting and improving it. 
 
+## Commits
+
+## Commits
+
+- Please label all commits with the commit type:
+    - `feat` - new features
+    - `fix`- bug fixes
+    - `test` - creating/modifying tests
+    - `style` - stylistic changes
+    - `doc` - documentation
+    - `refactor` - refactoring codebase
+- *e.g. feat: add login button to homepage*
 
 
 
