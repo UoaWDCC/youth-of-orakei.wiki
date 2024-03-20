@@ -42,12 +42,12 @@ _The PM and TL will be in charge of creating most of the tickets as time passes,
 
 If any of these terms are new to you, please refer to the FAQ at the bottom of this page. 
 
-### Step 1. 
+### Step 1. Making the Ticket
 On Jira, a ticket<sup>5</sup> will be assigned to you in the To-Do column, in Jira<sup>6</sup>. This task represents a task for you to complete in the next sprint cycle. For this example, we have the ticket 'Add Houston to the README'.   
 
 ![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/67ef84ba-af82-4f9b-8374-9251ca6d6a48)
 
-### Step 2.
+### Step 2. Making a Branch
 To work on the ticket, you can create a branch<sup>7</sup> in GitHub that is linked to it.   
 Important: **You must include the issue key in the name of the branch\* to link it to the Jira ticket**.  
   
@@ -56,14 +56,18 @@ In this case, it would be `ORAKEI-3`. One common way to do this is using `git ch
 
 _*Note that the branch name cannot have spaces, instead use dashes ('-') to separate words._
 
-### Step 3.
+### Step 3. Making Commits
 You will now be looking at this branch. Once you make your changes on your branch, you can make commits and **add the issue key to the name of your commit**. This will allow any commits to be seen within the associated Jira ticket. You can use GitHub Desktop, Visual Studio Code, or the Command Line to make your commits. I will use Visual Studio Code's built-in committing system for our example.  
   
 **Remember always to PLEASE COMMIT YOUR CHANGES OFTEN to your branch!** _(We don't wanna lose our progress here. This will also show the project execs that we're being productive ;) )_  
 ![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/10eee0f2-24ce-4383-ab86-d08313d759e0)  
 ![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/397c2d56-5cf1-4b8c-aee7-859e5aae6637)
 
-You can commit using the Command Line with the command `git commit -m "commit message"`.
+You can commit using the Command Line with the command `git commit -m "commit message"`.   
+For example, the commit message could be `git commit -m "ORAKEI-3 feat: Added Houston to the README"` where feat stands feature, meaning we added a _'feature'_ to the program.
+
+GitHub Desktop makes it easier, with just the click of a button:
+![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/ed13abc9-ff8d-43bf-83a6-2f622ba5c3d1)
 
 You may move your ticket from the To Do column to the In Progress one during this stage. 
 
@@ -73,7 +77,32 @@ Note: If you want to use the command line to publish your branch, you can use th
 If you did this step correctly, you should see a branch icon that you can hover over pop up in the corresponding Jira ticket.  
 ![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/51ff852e-bf8b-4d95-bdf8-6bbf83354789)
 
-### Step 4.
+### Step 4. Make a Test
+
+Tests are important for identifying bugs early on. Ideally, we want to test for most tickets to make sure the website is working correctly. We will be using Vitest for the unit testing of our project.
+
+First, let's check out Jira. If you click on your ticket, you should be brought to this screen. Click on the option for testing and select 'Requires Testing.'
+
+![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/79097c36-d56a-4b3d-a5aa-db396209910d)
+ 
+After that, you can drag that ticket to the 'In Testing' column.
+
+Now find the folder `test` within the main directory of the repo, and edit `readme.test.ts`. Add some code at the end similar to this but with your name instead of Houston:
+```ts
+test('Houston is on the README', () => {
+	expect(readMeText).toContain("Houston");
+})
+```
+
+Now here comes the actual testing! In the command line, execute the following command: `npm run test`. If you've written your name on the README, and your test is valid, then you should see all passes.
+
+![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/35bbf4b8-c440-4e0e-b425-06aea9427f47)
+
+**Make sure to commit your changes at this stage!** Use 'test' to specify that you worked on a test in this commit.
+
+Example Commit Message: "ORAKEI-3 test: Tested Houston was in the README"
+
+### Step 5. Pull Request
 Once you've finished your ticket, you can create a pull request<sup>8</sup> (or PR) on GitHub. First, navigate to the Pull request tab on GitHub and click 'New Pull Request.'
 
 ![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/f8188a01-6aa4-4eb9-b76a-3ab6db3c3074)
@@ -95,7 +124,7 @@ After your pull request has been reviewed and merged, you should now be able to 
 
 Please move this ticket to the Done column.
 
-### Step 5. Celebrate!
+### Step 6. Celebrate!
 Congrats!! You have successfully made changes to the repository! Houston is pleased with your work :)  
 
 ![image](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/cad61141-6ad9-4c25-b75c-eae41385b73c)
