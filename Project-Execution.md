@@ -25,27 +25,29 @@ We will be using user stories to outline the specific requirements our client wa
 Each ticket will have a user story associated with it.
 
 User stories follow this structure:
-As a **<role>**
-I want to **<action>**
-so that **<goal>**
+As a **role**  
+I want to **action**  
+so that **goal**  
 
 For example:
-As a young person wanting to join a YOO event
-I want to view the signup form
-so that I can let the event organizers know I am attending
+As a young person wanting to join a YOO event  
+I want to view the signup form  
+so that I can let the event organizers know I am attending  
 
 ## Acceptance Criteria
 
 Acceptance criteria define the boundaries of a user story. After we finish a ticket, we want to check if the user story is completed and working as intended. Acceptance criteria help us with this and is in the following format:
 
-Given **context**
-When **action**
-Then **intended outcome**
+Given **context**  
+When **action**  
+Then **intended outcome**  
 
 For example:
-Given the name input is blank in the contact form
-When the user clicks on the submit button
-Then the user is prompted to input their name, before submitting
+Given the name input is blank in the contact form  
+When the user clicks on the submit button  
+Then the user is prompted to input their name, before submitting  
+
+After our ticket is complete, we can write one or two acceptance criteria in the description, depending on the complexity of the ticket.
 
 ## Commits
 
