@@ -29,7 +29,7 @@ As a **role**
 I want to **action**  
 so that **goal**  
 
-For example:
+> For example:  
 As a young person wanting to join a YOO event  
 I want to view the signup form  
 so that I can let the event organizers know I am attending  
@@ -42,7 +42,7 @@ Given **context**
 When **action**  
 Then **intended outcome**  
 
-For example:
+For example:  
 Given the name input is blank in the contact form  
 When the user clicks on the submit button  
 Then the user is prompted to input their name, before submitting  
