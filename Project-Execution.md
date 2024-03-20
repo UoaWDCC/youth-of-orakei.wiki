@@ -24,7 +24,7 @@ We will be using user stories to outline the specific requirements our client wa
 
 Each ticket will have a user story associated with it.
 
-User stories follow this structure:
+User stories follow this structure:  
 As a **role**  
 I want to **action**  
 so that **goal**  
