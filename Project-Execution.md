@@ -30,9 +30,9 @@ I want to **action**
 so that **goal**  
 
 > For example:  
-As a young person wanting to join a YOO event  
-I want to view the signup form  
-so that I can let the event organizers know I am attending  
+**As a** young person wanting to join a YOO event  
+**I want** to view the signup form  
+**so that** I can let the event organizers know I am attending  
 
 ## Acceptance Criteria
 
@@ -42,10 +42,10 @@ Given **context**
 When **action**  
 Then **intended outcome**  
 
-For example:  
-Given the name input is blank in the contact form  
-When the user clicks on the submit button  
-Then the user is prompted to input their name, before submitting  
+> For example:  
+**Given** the name input is blank in the contact form  
+**When** the user clicks on the submit button  
+**Then** the user is prompted to input their name, before submitting  
 
 After our ticket is complete, we can write one or two acceptance criteria in the description, depending on the complexity of the ticket.
 
