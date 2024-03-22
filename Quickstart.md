@@ -1,1 +1,1 @@
-![Readme](https://github.com/UoaWDCC/youth-of-orakei/blob/main/README.md)
+More info is on the [README](https://github.com/UoaWDCC/youth-of-orakei/blob/main/README.md)
