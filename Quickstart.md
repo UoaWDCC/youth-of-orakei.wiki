@@ -4,5 +4,5 @@ More info is on the [README](https://github.com/UoaWDCC/youth-of-orakei/blob/mai
   
 2. Use `npm start` to run the program on `localhost:4321`.
 
-WIP
+## WIP FOR FUTURE
 Create a .env file for all NOTION API stuff in your local repo.
