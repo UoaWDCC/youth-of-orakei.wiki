@@ -1,8 +1,7 @@
 # Notion to Astro
 
 ## Overview
-![YOO-ASTRO-NOTION](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/5bf44cc6-6eed-48d6-9c3d-09fb8683c887)
-
+![YOO-ASTRO-NOTION](https://github.com/UoaWDCC/youth-of-orakei/assets/55444457/ec36d6d4-8aa9-464c-8b63-1803fbcd4a3b)
 
 Astro can load markdown files into HTML and CSS. The current plan is to convert the Notion notes into Markdown first, then use an Astro Layout to display it on the page.
 
