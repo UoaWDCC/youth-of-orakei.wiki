@@ -30,4 +30,4 @@ https://docs.astro.build/en/guides/testing/
 
 # Deployment
 
-This project is deployed at ASK ALEX M.
+This project is deployed at [orakei.wdcc.co.nz](http://orakei.wdcc.co.nz/) and [staging.orakei.wdcc.co.nz](http://staging.orakei.wdcc.co.nz/)
