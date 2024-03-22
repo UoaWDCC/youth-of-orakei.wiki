@@ -7,7 +7,7 @@ Astro can load markdown files into HTML and CSS. The current plan is to convert 
 
 > An Astro Layout is a reusable UI structure that provides common shared UI elements such as headers, navigation bars, and footers. They will be stored in `src/layouts`.
 
-How does the Markdown get formatted into the layout?
+### How does the Markdown get formatted into the layout?
 
 At the top of the Markdown file, we can state which layout we'll use at the top of the page (between the dashed fences). This top part of the page is called the *frontmatter*. For example:
 ```astro
